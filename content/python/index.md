@@ -17,6 +17,9 @@ Another option, if you don’t want to install anything, is to use an online IDE
 
 #### Learning the Python language
 
+**[Python Detective](https://coderdojobrighton.github.io/python-detective/)** is our own game: write real Python in your browser to solve crimes and catch a thief. There's nothing to install. See our [detective games](/detective-games/) for more.
+
+
 **Repl.it** have a [Python classroom](https://repl.it/community/classrooms/17929) this gives you lots of programming challenges to try for yourself (which would take you through everything you need to know for programming in the GCSE syllabus!). We are also working on some Coder Dojo Brighton tutorials using Repl.it, and the first is:
 
 - [Python Text Adventure](https://python-text-adventure.readthedocs.io/en/latest/): create a world of your own for players to explore, and get to know the Python language: learning about functions, if-statements and data structures.
