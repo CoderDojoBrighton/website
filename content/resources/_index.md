@@ -9,6 +9,8 @@ Here are a few useful websites that can help you develop your coding skills and 
 
 #### Beginner
 
+[Detective games](/detective-games/) – our own games! Solve crimes by writing real Python in [Python Detective](https://coderdojobrighton.github.io/python-detective/), or by using the Linux command line in [Linux Detective](https://coderdojobrighton.github.io/linux-mystery/). They run in your browser, so there's nothing to install.
+
 [Scratch](http://scratch.mit.edu/) – Scratch is a visual programming environment and toolkit for making games, animated stories and interactive art. If you’ve never coded before this is a great place to start! It has a huge online community and loads of starter projects to get you up and running. Here’s a [link](https://resources.scratch.mit.edu/www/cards/en/Scratch2Cards.pdf) to the cards that we use.
 
 [Alice](http://www.alice.org/) – Alice is kind of the 3D version of Scratch: you can make 3D animations, videos and interactive games using a graphical drag-and-drop interface. Alice teaches fundamental programming concepts through fun projects.
